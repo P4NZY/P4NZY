@@ -4,7 +4,7 @@ data science & ai student @ leiden · anatidae enjoyer · meow meow meow
 
 **currently building:** retro winamp-style players for apple music, spotify & soundcloud
 
-**tools:** python · javascript · html/css
+**tools:** python · javascript · html/css · SQL if u count that too
 
 i like claude · find me on [instagram](https://instagram.com/marcus.phonk)
 
